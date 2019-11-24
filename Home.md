@@ -1,8 +1,8 @@
-#uLaunch Previewer wiki
+# uLaunch Previewer wiki
 
 Welcome to the wiki
 
-##How to use
+## How to use
 
 All folders is on `Documents\uLaunch-Previewer`
 
