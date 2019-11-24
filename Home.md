@@ -12,7 +12,7 @@ The previewer settings is in the folder `testersettings`
 
 (For homebrew's entries put your image in the sdmc and set the icon to `sdmc:/path/to/img`)
 
-## How configure the previewer
+## How to configure the previewer
 
 ### menuitems.json
 
