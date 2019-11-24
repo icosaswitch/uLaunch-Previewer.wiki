@@ -59,7 +59,7 @@ is the startup show for users<br>
 
 in the all user object you have:<br>
 `username`: `name` : the name of the user<br>
-`usericon`: `default`|`path/to/icon` : the user icon (`default` is gray)<br>
+`usericon`: `default`|`path/to/icon` : the user icon (256x256) (`default` is gray)<br>
 `password`: `false`|`pwd`: the user password<br>
 
 ### for uLaunch Themeing see [uLaunch Themeing](https://github.com/XorTroll/uLaunch/wiki/Themeing) and for uLaunch Entries see [uLaunch Entries](https://github.com/XorTroll/uLaunch/wiki/Entries#homebrew-specific-type-2) (ONLY TYPE 2 IS COMPATIBLE)
