@@ -1,7 +1,5 @@
 # uLaunch Previewer wiki
 
-Welcome to the wiki
-
 ## How to use
 
 All Application folders is on `Documents\uLaunch-Previewer`
