@@ -1,4 +1,4 @@
-# Here is the detail of the UI.json of themes
+# Here is the details of the UI.json for themes
 
 {<br>
       `suspended_final_alpha`: `80`: Is the opacity of the final phase of the suspended game image<br>
