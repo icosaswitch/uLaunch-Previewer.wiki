@@ -1,15 +1,15 @@
 # Here is the details of the UI.json for themes
 
 {<br>
-      `suspended_final_alpha`: `80`: Is the opacity of the final phase of the suspended game image<br>
-      `menu_focus_color`: `#5ebcffff`<img width="15" height="15" src="https://img.shields.io/badge/--%235ebcff?style=for-the-badge"/>: Is the Menu color (in startup/settings/themes/languages) when selected<br>
-      `menu_bg_color`: `#0094ffff`<img width="15" height="15" src="https://img.shields.io/badge/--%230094ff?style=for-the-badge"/>: Is the Menu color (in startup/settings/themes/languages)<br>
-      `text_color`: `#e1e1e1ff`<img width="15" height="15" src="https://img.shields.io/badge/--%23e1e1e1?style=for-the-badge"/>: Is the color of all text in uLaunch except for toast (notification)<br>
+      `suspended_final_alpha`: `80`: Final alpha the suspended title's capture will have (0 would be to fully hide it)<br>
+      `menu_focus_color`: `#5ebcffff`<img width="15" height="15" src="https://img.shields.io/badge/--%235ebcff?style=for-the-badge"/>: Color menu's items will have when they're on focus<br>
+      `menu_bg_color`: `#0094ffff`<img width="15" height="15" src="https://img.shields.io/badge/--%230094ff?style=for-the-badge"/>: All menus' bg color<br>
+      `text_color`: `#e1e1e1ff`<img width="15" height="15" src="https://img.shields.io/badge/--%23e1e1e1?style=for-the-badge"/>: Color all UI's texts will use<br>
       `toast_text_color`: `#e1e1e1ff`<img width="15" height="15" src="https://img.shields.io/badge/--%23e1e1e1?style=for-the-badge"/>: Is the color of the toast (notification) text<br>
       `toast_base_color`: `#282828ff`<img width="15" height="15" src="https://img.shields.io/badge/--%23282828?style=for-the-badge"/>: Is the color of the background of the toast (notification)<br>
-      `menu_folder_text_x`: `30`: Is the posX of the name of the Folder in Main Menu<br>
-      `menu_folder_text_y`: `200`: Is the posY of the name of the Folder in Main Menu<br>
-      `menu_folder_text_size`: `25`: Is the TextSize of the name of the Folder in Main Menu<br>
+      `menu_folder_text_x`: `30`: Is the posX for the small text shown over folder icons in the main menu<br>
+      `menu_folder_text_y`: `200`: Is the posY for the small text shown over folder icons in the main menu<br>
+      `menu_folder_text_size`: `25`: Is the TextSize for the small text shown over folder icons in the main menu<br>
       `startup_menu`: {: Is the position of elements in Startup Menu<br>
             `info_text` : {: Is the position of the text info<br>
                   `x`: `35`<br>
