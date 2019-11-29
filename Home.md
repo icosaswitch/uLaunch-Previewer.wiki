@@ -64,4 +64,4 @@ in the all user object you have:<br>
 
 ### for uLaunch Themeing see [uLaunch Themeing](https://github.com/XorTroll/uLaunch/wiki/Themeing) and for uLaunch Entries see [uLaunch Entries](https://github.com/XorTroll/uLaunch/wiki/Entries#homebrew-specific-type-2) (ONLY TYPE 2 IS COMPATIBLE)
 
-## For more details on UI.json see the [UI Page](https://github.com/IcosaSwitch/uLaunch-Previewer/wiki/UI)
+### For more details on the UI.json see the [UI Page](https://github.com/IcosaSwitch/uLaunch-Previewer/wiki/UI)
