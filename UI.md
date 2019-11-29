@@ -7,9 +7,9 @@
       `text_color`: `#e1e1e1ff`<img width="15" height="15" src="https://img.shields.io/badge/--%23e1e1e1?style=for-the-badge"/>: Is the color of all text in uLaunch except for toast (notification)<br>
       `toast_text_color`: `#e1e1e1ff`<img width="15" height="15" src="https://img.shields.io/badge/--%23e1e1e1?style=for-the-badge"/>: Is the color of the toast (notification) text<br>
       `toast_base_color`: `#282828ff`<img width="15" height="15" src="https://img.shields.io/badge/--%23282828?style=for-the-badge"/>: Is the color of the background of the toast (notification)<br>
-      `menu_folder_text_x`: `30`: Is the posX of the name of the Folder in Menu<br>
-      `menu_folder_text_y`: `200`: Is the posY of the name of the Folder in Menu<br>
-      `menu_folder_text_size`: `25`: Is the TextSize of the name of the Folder in Menu<br>
+      `menu_folder_text_x`: `30`: Is the posX of the name of the Folder in Main Menu<br>
+      `menu_folder_text_y`: `200`: Is the posY of the name of the Folder in Main Menu<br>
+      `menu_folder_text_size`: `25`: Is the TextSize of the name of the Folder in Main Menu<br>
       `startup_menu`: {: Is the position of elements in Startup Menu<br>
             `info_text` : {: Is the position of the text info<br>
                   `x`: `35`<br>
