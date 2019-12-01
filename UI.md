@@ -47,7 +47,7 @@
                   `y`: `53`<br>
                   `visible`: `true`|`false`<br>
             }<br>
-            `web_icon` : {: Is the position of the WebIcon.png<br>
+            `controller_icon` : {: Is the position of the ControllerIcon.png<br>
                   `x`: `340`<br>
                   `y`: `53`<br>
                   `visible`: `true`|`false`<br>
