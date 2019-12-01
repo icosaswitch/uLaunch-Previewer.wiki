@@ -52,6 +52,8 @@ Example with Hbmenu:
 `firmware`: `x.x.x` : The Switch Firmware<br>
 `consolename`: `name` : The Switch name<br>
 After is all uLaunch Settings<br>
+`joyconleft`: `#00c3e3`<img width="15" height="15" src="https://img.shields.io/badge/--%2300c3e3?style=for-the-badge"/>: The Joycon right color<br>
+`joyconright`: `#ff4554`<img width="15" height="15" src="https://img.shields.io/badge/--%23ff4554?style=for-the-badge"/>: The Joycon right color
 
 ### users.json
 
