@@ -52,7 +52,7 @@ Example with Hbmenu:
 `firmware`: `x.x.x` : The Switch Firmware<br>
 `consolename`: `name` : The Switch name<br>
 After is all uLaunch Settings<br>
-`joyconleft`: `#00c3e3`<img width="15" height="15" src="https://img.shields.io/badge/--%2300c3e3?style=for-the-badge"/>: The Joycon right color<br>
+`joyconleft`: `#00c3e3`<img width="15" height="15" src="https://img.shields.io/badge/--%2300c3e3?style=for-the-badge"/>: The Joycon left color<br>
 `joyconright`: `#ff4554`<img width="15" height="15" src="https://img.shields.io/badge/--%23ff4554?style=for-the-badge"/>: The Joycon right color
 
 ### users.json
@@ -64,6 +64,6 @@ in the all user object you have:<br>
 `usericon`: `default`|`path/to/icon` : the user icon (256x256) (`default` is gray)<br>
 `password`: `false`|`pwd`: the user password<br>
 
-### for uLaunch Themeing see [uLaunch Themeing](https://github.com/XorTroll/uLaunch/wiki/Themeing) and for uLaunch Entries see [uLaunch Entries](https://github.com/XorTroll/uLaunch/wiki/Entries#homebrew-specific-type-2) (ONLY TYPE 2 IS COMPATIBLE)
+### for uLaunch Themeing see [uLaunch Themeing](https://github.com/XorTroll/uLaunch/wiki/Themeing) and for uLaunch Entries see [uLaunch Entries](https://github.com/XorTroll/uLaunch/wiki/Entries#homebrew-specific-type-2)
 
 ### For more details on the UI.json see the [UI Page](https://github.com/IcosaSwitch/uLaunch-Previewer/wiki/UI)
